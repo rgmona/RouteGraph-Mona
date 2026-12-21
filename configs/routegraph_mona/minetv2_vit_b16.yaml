@@ -1,0 +1,14 @@
+# RouteGraph-Mona, MinetV2, ViT-B/16
+data_dir: data/clean_exact_hash/MinetV2/imagefolder
+method: routegraph_mona
+backbone: vit_b_16
+batch_size: 32
+lr: 9.0e-5
+weight_decay: 1.0e-4
+label_smoothing: 0.05
+adapter_dim: 96
+router_dim: 32
+num_anchors: 1
+route_lambda: 0.03
+route_margin: 0.05
+selection_metric: loss

@@ -1,0 +1,14 @@
+# RouteGraph-Mona, MinetV2, Swin-B
+data_dir: data/clean_exact_hash/MinetV2/imagefolder
+method: routegraph_mona
+backbone: swin_b
+batch_size: 32
+lr: 1.0e-4
+weight_decay: 1.0e-4
+label_smoothing: 0.15
+adapter_dim: 96
+router_dim: 32
+num_anchors: 1
+route_lambda: 0.03
+route_margin: 0.05
+selection_metric: loss
